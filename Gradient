@@ -20,12 +20,6 @@ local function apply(obj)
 	end
 end
 
-	elseif obj:IsA("Highlight") then
-		obj.OutlineColor = gradient()
-		obj.FillColor = gradient()
-	end
-end
-
 -- Bereits vorhandene Objekte
 for _, obj in ipairs(workspace:GetDescendants()) do
 	apply(obj)
